@@ -1,4 +1,3 @@
-## Current limitations and known issues:
 **Hierarchies**
 * if a Variable refers to a Hierarchy and is a mandatory field, we currently cannot support this.
 
