@@ -17,9 +17,47 @@
          > Please keep in mind that you need to comment or uncomment the necessary section to use the functionality. 
 
    **Please refer to the comments within the Data Load Script section to configure your Metadata-Extraction**
+   
 
- 3. To save the Metadata Extraction results and to reuse them within the 2nd section you need to define a Library to store the results (qvd files) in a Folderconnection.
+----------
+
+
+#### Extract Metadata:
+ 1. To save the Metadata Extraction results and to reuse them within the 2nd section you need to define a Library to store the results (qvd files) in a Folderconnection.
 * Define a Folderconnection 
-* set variable **v_QVDs** to the created Folderconnection
+* set variable **v_QVDs** to the created Folderconnection (in further steps we call it **QVD Folder**)
+ 2. Copy the files (**LOAD_App_Metadata.qvs**, **LOAD_BW_Metadata.qvs**) to your  **QVD Folder**.
 
- 4.  
+ 3.  Now define the set of SAP BW system(s) within the INLINE Table as described in the Data-Load Script
+ 
+ 4.  Run the LOAD Script. Make sure that only **SUB LOADALL_CUSTOM** gets executed.
+ 
+ 5. You will gain 2 files for each SAP BW system (**QUERYS_"SID".qvd, QUERYS_"SID".txt**)
+ 
+ 6. **"THIS STEP IS OPTIONAL"** You can limit the amount of QUERY's for the final Metadata-Extraction process by creating a copy of the file (**QUERYS_"SID".txt**). Rename it to **QUERYS_"SID"_custom.txt** within the qvd folder and limit the amount of Query's in the **QUERYS_"SID"_custom.txt** file by deleting unnecessary lines.
+ 
+ 7. Now you are ready to extract the complete Metadata to do so **comment the CALL LOADALL** and **uncomment CALL LOADALL_CUSTOM** sub.
+ 
+ 8. Execute the Loadscript.
+ 
+ 9. Comment **CALL LOADALL SUB**. 
+
+
+----------
+
+
+#### Load Metadata:
+1. Go to script-section to Load Metadata.
+
+2. Uncomment the **CALL METADATA SUB** and execute the Loadscript again.
+
+
+----------
+
+
+#### Make the Qlik Data Concierge accessible for your users.
+
+To make the Qlik Data Concierge accessible for your users you need to publish the reloaded application to a Stream in Qlik Sense that is accessible for your users.
+
+
+####**You are now good to go with the Qlik Data Concierge.**
