@@ -15,4 +15,4 @@ In the right panel you can find an overview about the different installation ste
 
 
 ***
-> Please keep in mind this is an ongoing process to complete the documentation for QDC. We will keep this documentation Up2date as current as possible.
+Please keep in mind this is an ongoing process to complete the documentation for QDC. We will keep this documentation Up2date as current as possible.
