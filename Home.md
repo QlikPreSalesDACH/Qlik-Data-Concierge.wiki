@@ -8,10 +8,12 @@ In the right panel you can find an overview about the different installation ste
 
 * [Setup a Quick Demo (Mashup only / no App-creation possible)](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-a-Quick-Demo)
 
+
 * Setup complete scenario
-   * [Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
    * [Setup Mashup](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
    * [Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
+   * [Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
+
 
 * [Requirements](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
 * [Current limitations and known issues](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Current-limitations-and-known-issues)
