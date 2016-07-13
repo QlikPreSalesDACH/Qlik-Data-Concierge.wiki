@@ -1,4 +1,3 @@
-## Requirements:
 **General**
 * Qlik Sense 2.2 Enterprise
 
