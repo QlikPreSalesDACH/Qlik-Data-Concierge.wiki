@@ -1,6 +1,8 @@
  1. Please navigate to your **Qlik Sense Hub** to open the imported Application (**Qlik Data Concierge V1.2**)
 
  2. Enter the "**Data Load Editor**" to edit the script.
+ 
+ ![enter image description here](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Concierge/master/IMAGES/11.png)
 
    The Script contains 2 different sections. Each section has it's own purpose.
     * **Extract Metadata**:
@@ -23,18 +25,23 @@
 
 
 #### Extract Metadata:
- 1. To save the Metadata Extraction results and to reuse them within the 2nd section you need to define a Library to store the results (qvd files) in a Folderconnection.
-* Define a Folderconnection 
-* set variable **v_QVDs** to the created Folderconnection (in further steps we call it **QVD Folder**)
+ 1. To save the Metadata Extraction results and to reuse them within the 2nd section you need to define a Library to store the results (qvd files) in a Folder-Connection.
+* Create a Folder-Connection to your designated QVD Store (in further steps we call it **QVD Folder**)
+* set variable **v_QVDs** to the created Folder-Connection
+
+ ![enter image description here](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Concierge/master/IMAGES/12.png)
+
  2. Copy the files (**LOAD_App_Metadata.qvs**, **LOAD_BW_Metadata.qvs**) to your  **QVD Folder**.
 
  3.  Now define the set of SAP BW system(s) within the INLINE Table as described in the Data-Load Script
+
+ ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Concierge/master/IMAGES/10.png)
  
  4.  Run the LOAD Script. Make sure that only **SUB LOADALL_CUSTOM** gets executed.
  
- 5. You will gain 2 files for each SAP BW system (**QUERYS_"SID".qvd, QUERYS_"SID".txt**)
+ 5. You will gain 2 files for each SAP BW system (**QUERYS_"SYSID".qvd, QUERYS_"SYSID".txt**)
  
- 6. **"THIS STEP IS OPTIONAL"** You can limit the amount of QUERY's for the final Metadata-Extraction process by creating a copy of the file (**QUERYS_"SID".txt**). Rename it to **QUERYS_"SID"_custom.txt** within the qvd folder and limit the amount of Query's in the **QUERYS_"SID"_custom.txt** file by deleting unnecessary lines.
+ 6. **"THIS STEP IS OPTIONAL"** You can limit the amount of QUERY's for the final Metadata-Extraction process by creating a copy of the file (**QUERYS_"SYSID".txt**). Rename it to **QUERYS_"SYSID"_custom.txt** within the qvd folder and limit the amount of Query's in the **QUERYS_"SYSID"_custom.txt** file by deleting unnecessary lines.
  
  7. Now you are ready to extract the complete Metadata to do so **comment the CALL LOADALL** and **uncomment CALL LOADALL_CUSTOM** sub.
  
