@@ -20,8 +20,14 @@
 
    * Qlik Data Concierge 1.1
 
-Configure the DataConcierge.js file according to the customer's system (URL, App id of Qlik Data Concierge 1.1) 
+      Configure the DataConcierge.js file according to the customer's system (URL, App id of Qlik Data Concierge 1.1) 
 
-**typically, only these two variables at the top of the .js file will have to be modified. The AppID can be derived from the QMC app overview, after including the AppID column to the view.**
+   **typically, only these two variables at the top of the .js file will have to be modified. The AppID can be derived from the QMC app overview, after including the AppID column to the view.**
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/1.png)
+   ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/1.png)
+
+4. Access the Mashup
+
+   Now it should be possible to open the QDC-Mashup in your Browser. To open the QDC type in the URL to the Mashup in the address filed of your browser like this:
+
+   `http(s)://<SERVERNAME>/resources/DataConciergev11/DataConcierge.html`
