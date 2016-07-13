@@ -25,4 +25,4 @@
 
    Now it should be possible to open the QDC-Mashup in your Browser. To open the QDC type in the URL to the Mashup in the address field of your browser like this:
 
-   `http(s)://<SERVERNAME>/resources/DataConciergev21/DataConcierge.html`
+   `http(s)://<SERVERNAME>/resources/DataConciergev12/DataConcierge.html`
