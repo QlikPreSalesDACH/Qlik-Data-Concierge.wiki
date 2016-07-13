@@ -21,8 +21,14 @@
 
    ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/1.png)
 
-4. Access the Mashup
+5. Access the Mashup
 
    Now it should be possible to open the QDC-Mashup in your Browser. To open the QDC type in the URL to the Mashup in the address field of your browser like this:
 
    `http(s)://<SERVERNAME>/resources/DataConciergev12/DataConcierge.html`
+
+
+----------
+Now the Mashup is accessible and uses the imported Qlik Sense Application to offer the selection dialog. Please go the the next installation section to setup the Meta-data extraction from your SAP BW system(s).
+
+[Jump to  "Setup Metadata Extraction"](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
