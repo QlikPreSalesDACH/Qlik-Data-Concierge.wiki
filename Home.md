@@ -1,4 +1,4 @@
-## Welcome to the Qlik-Data-Qoncierge wiki!
+## Welcome to the Qlik-Data-Concierge wiki!
 
 At first we like to say **"Thank You"** for using **Qlik Data Concierge(QDC)**. Within this WIKI-documentation you will find a step by step installation guideline to install the QDC in your environment.
 
