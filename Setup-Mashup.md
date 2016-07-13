@@ -13,13 +13,9 @@
       > * If you like to establish connections to several (more than 1) SAP BW systems you need to setup Data Connections for each SAP BW system.
 
 
-3. Import the 2 Qlik Sense Apps:
+3. Import the Qlik Sense Application in your Qlik Sense QMC (Qlik Data Concierge V1.2.qvf):
 
-   * Qlik Data Concierge Extraction 1.1
-
-   * Qlik Data Concierge 1.1
-
-      Configure the DataConcierge.js file according to the customer's system (URL, App id of Qlik Data Concierge 1.1) 
+4. Configure the DataConcierge.js file according to the customer's system (URL, App id of Qlik Data Concierge V1.2) 
 
    **typically, only these two variables at the top of the .js file will have to be modified. The AppID can be derived from the QMC app overview, after including the AppID column to the view.**
 
@@ -27,6 +23,6 @@
 
 4. Access the Mashup
 
-   Now it should be possible to open the QDC-Mashup in your Browser. To open the QDC type in the URL to the Mashup in the address filed of your browser like this:
+   Now it should be possible to open the QDC-Mashup in your Browser. To open the QDC type in the URL to the Mashup in the address field of your browser like this:
 
-   `http(s)://<SERVERNAME>/resources/DataConciergev11/DataConcierge.html`
+   `http(s)://<SERVERNAME>/resources/DataConciergev21/DataConcierge.html`
