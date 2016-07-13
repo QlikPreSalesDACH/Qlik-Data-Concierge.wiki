@@ -5,14 +5,14 @@ This document explains how to setup custom connectors within Qlik Sense with Sta
 
 ### Installation custom connectors
 
-Custom connectors have to be installed into the directory **C:\Program Files\Common Files\Qlik\Custom Data**. QlikView Connectors are installed within **C:\Program Files\Common Files\QlikTech\Custom Data**. If you want to install QlikView SAP Connectors (Extractor Connector, Bex Connector, etc.) for reuse within Qlik Sense, just copy the complete folders (e.g. QvBexConnector) to **C:\Program Files\Common Files\Qlik\Custom Data**. 
+Custom connectors have to be installed into the directory **C:\Program Files\Common Files\Qlik\Custom Data**. QlikView Connectors are installed within **C:\Program Files\Common Files\QlikTech\Custom Data**. If you want to install QlikView SAP Connectors (BAPI Connector and Bex Connector) for reuse within Qlik Sense, just copy the complete folders (QvBexConnector and QvSAPConnector) to **C:\Program Files\Common Files\Qlik\Custom Data**. 
 
-**Restart Qlik Sense Services after the installation!**
+**Restart Qlik Sense Engine Services after the installation!**
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/5.JPG)
+![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/5.png)
 
 ### Create new data connection
-Custom connectors are not available within standard data connection dialogues of Qlik Sense. You first have to create a “dummy” data connection (e.g. OLEDB) and change the connection string afterwards.
+Custom connectors are not available within standard data connection dialogues of Qlik Sense. You first have to create a “dummy” data connection (e.g. OLE DB) and change the connection string afterwards.
 
 ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/6.JPG)
 
