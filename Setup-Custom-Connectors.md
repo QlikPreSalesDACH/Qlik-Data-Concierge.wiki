@@ -1,0 +1,31 @@
+## Introduction
+This document explains how to setup custom connectors within Qlik Sense with Standard Mode (without legacy mode).
+
+## Qlik Sense Server
+
+### Installation custom connectors
+
+Custom connectors have to be installed into the directory **C:\Program Files\Common Files\Qlik\Custom Data**. QlikView Connectors are installed within **C:\Program Files\Common Files\QlikTech\Custom Data**. If you want to install QlikView SAP Connectors (Extractor Connector, Bex Connector, etc.) for reuse within Qlik Sense, just copy the complete folders (e.g. QvBexConnector) to **C:\Program Files\Common Files\Qlik\Custom Data**. Restart Qlik Sense Services after the installation!
+
+### Create new data connection
+Custom connectors are not available within standard data connection dialogues of Qlik Sense. You first have to create a “dummy” data connection (e.g. OLEDB) and change the connection string afterwards.
+
+### Customize new data connection
+Generate a connection string for the custom connector within a QlikView Desktop Client. For SAP Bex Connector a connection string looks like this:
+
+`CUSTOM CONNECT TO
+"Provider=QvBexConnector.exe;servertype=0;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
+;SNC_MODE=false;SNC_QOP=9;XUserId=xxx;XPassword=xxx;";`
+
+
+Go to QMC-> Data Connections and search for the data connections created by the steps mentioned above.
+
+Replace the connection string by your QlikView connection string. Delete the sections UserID and Password from the connection string. Afterwards the connection string should look like this:
+
+`CUSTOM CONNECT TO
+"Provider=QvBexConnector.exe;servertype=0;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
+;SNC_MODE=false;SNC_QOP=9;";`
+
+Use the User ID and Password fields of the Data Connection Edit Screen to provide your credentials.
+
+Now your new data connection is ready to use within data load editor.
