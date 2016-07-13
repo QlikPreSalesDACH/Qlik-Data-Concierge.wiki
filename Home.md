@@ -6,7 +6,7 @@ In the right panel you can find an overview about the different installation ste
 
 ## Table of content:
 
-* [Setup a Quick Demo (Mashup only / no App-creation possible)](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
+* [Setup a Quick Demo (Mashup only / no App-creation possible)](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-a-Quick-Demo)
 
 * Setup complete scenario
    * [Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
