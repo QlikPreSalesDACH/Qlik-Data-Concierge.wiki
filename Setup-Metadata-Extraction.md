@@ -7,7 +7,7 @@
 	    * Within this section the Metadata from every configured SAP BW system will be collected.
  process
 
-   * **Load Metadata**:
+  * **Load Metadata**:
 	   * The Load Metadata section uses the extracted Metadata to load the Query-definition and all of their related Metadata (Dimensions, Measures, Variables etc.)
 
 
