@@ -2,7 +2,6 @@
 
 1. Install the Data Concierge Mashup by unzipping the DataConciergev11.zip file to C:\Program Files\Qlik\Sense\Client on your Sense Server (tested in Server 2.1, 2.2 and 3.0 as of 06/2016)
 
-
 2. Setup your Data Connections to BW within Qlik Sense - follow steps [Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
 
       > please note: Change of connections strings does in fact not require access to QMC as described in the PDF anymore, instead, it can also be done right from the data connections panel (Edit connection ) within the data load editor
