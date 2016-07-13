@@ -4,13 +4,13 @@
 
 2. Setup your Data Connections to BW within Qlik Sense - follow steps [Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
 
-      > please note: Change of connections strings does in fact not require access to QMC as described in the PDF anymore, instead, it can also be done right from the data connections panel (Edit connection ) within the data load editor
-
-      **!!! Don't forget to restart the Qlik Sense Engine Service after copying the folders QvBexConnector and QvSAPConnector to C:\ProgramData\Qlik\Custom Data) !!!**
-
       * For the BAPI Connector
 
       * For the Bex Connector
+
+      > * Don't forget to restart the Qlik Sense Engine Service after copying the folders QvBexConnector and QvSAPConnector to C:\ProgramData\Qlik\Custom Data.
+
+      > * If you like to establish connections to several (more than 1) SAP BW systems you need to setup Data Connections for each SAP BW system.
 
 
 3. Import the 2 Qlik Sense Apps:
