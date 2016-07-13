@@ -6,14 +6,15 @@ In the right panel you can find an overview about the different installation ste
 
 ## Table of content:
 
-
-* **1. Setup complete scenario**
-   * [1.1. Setup Mashup](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
-   * [1.2. Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
-   * [1.3. Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
+* [**1. Requirements**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
 
 
-* [**Requirements**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
+* **2. Setup complete scenario**
+   * [2.1. Setup Mashup](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
+   * [2.2. Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
+   * [2.3. Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
+
+
 * [**Current limitations and known issues**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Current-limitations-and-known-issues)
 
 ***
