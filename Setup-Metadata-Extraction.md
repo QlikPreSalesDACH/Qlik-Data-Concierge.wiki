@@ -43,11 +43,11 @@
  
  6. **"THIS STEP IS OPTIONAL"** You can limit the amount of QUERY's for the final Metadata-Extraction process by creating a copy of the file (**QUERYS_"SYSID".txt**). Rename it to **QUERYS_"SYSID"_custom.txt** within the qvd folder and limit the amount of Query's in the **QUERYS_"SYSID"_custom.txt** file by deleting unnecessary lines.
  
- 7. Now you are ready to extract the complete Metadata to do so **comment the CALL LOADALL** and **uncomment CALL LOADALL_CUSTOM** sub.
+ 7. Now you are ready to extract the complete Metadata to do so **comment the CALL LOADALL_CUSTOM** and **uncomment CALL LOADALL** sub.
  
  8. Execute the Loadscript.
  
- 9. Comment **CALL LOADALL SUB**. 
+ 9. Comment **CALL LOADALL**. 
 
 
 ----------
@@ -56,7 +56,7 @@
 #### Load Metadata:
 1. Go to script-section to Load Metadata.
 
-2. Uncomment the **CALL METADATA SUB** and execute the Loadscript again.
+2. Uncomment the **CALL METADATA** and execute the Loadscript again.
 
 
 ----------
