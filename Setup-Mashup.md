@@ -6,7 +6,7 @@
 
       * For the BAPI Connector
 
-      * For the Bex Connector
+      * For the BEx Connector
 
       > * Don't forget to restart the Qlik Sense Engine Service after copying the folders QvBexConnector and QvSAPConnector to C:\ProgramData\Qlik\Custom Data.
 
