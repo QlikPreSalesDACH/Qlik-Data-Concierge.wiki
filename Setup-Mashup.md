@@ -7,10 +7,17 @@
       * For the BAPI Connector
 
       * For the BEx Connector
+         * **Using Qlik SAP Connector smaller than 6.3.0:**
+      Setup your BEx Connections as described in the following steps [Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
+        
+         * **Using Qlik SAP Connector 6.3.0 :**
+            Version 6.3.0 delivers a native Qlik Sense BEx Connector. If you like to use the native Qlik Sense BEx Connector you will find some information for configuration here:
+               * [Qlik Connector for use with SAP Netweaver 6.3](http://help.qlik.com/en-US/connectors/Subsystems/SAP_SQL_Connector_help/Content/6.3/ReleaseInfo/QlikSense-6.3.htm)
+               * [Create an SAP BEx connection](http://help.qlik.com/en-US/connectors/Subsystems/SAP_SQL_Connector_help/Content/6.3/QS-connection/SAP-BEx-create-connection.htm)
+          
 
-      > * Don't forget to restart the Qlik Sense Engine Service after copying the folders QvBexConnector and QvSAPConnector to C:\ProgramData\Qlik\Custom Data.
-
-      > * If you like to establish connections to several (more than 1) SAP BW systems you need to setup Data Connections for each SAP BW system.
+   > * Don't forget to restart the Qlik Sense Engine Service after copying the folders QvBexConnector and QvSAPConnector to C:\ProgramData\Qlik\Custom Data.
+   > * If you like to establish connections to several (more than 1) SAP BW systems you need to setup Data Connections for each SAP BW system.
 
 
 3. Import the Qlik Sense Application in your Qlik Sense QMC (Qlik Data Concierge V1.2.qvf):
