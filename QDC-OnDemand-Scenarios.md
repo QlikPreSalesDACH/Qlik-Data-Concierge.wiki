@@ -30,17 +30,10 @@ Both scenarios are using our internal ODI (OnDemand) extension to generate pre d
 
 If you like to get more information about the odi (OnDemand) extensions please qlik on the [link](http://help.qlik.com/en-US/sense-developer/3.1/pdf/User%20Guide%20%E2%80%93%20OnDemandApplicationGeneration%20Extension.pdf).
 
-----------
 Setup OnDemand Scenarios
 --------------------------------------
+The OnDemand Scenarios are working in the Qlik internal environment. It is not possible to gain access on the defined data from outside. 
 
-   
-----------
+We are delivering these 2 scenarios to give you a kind of a blueprint to generate your onDemand Scenario that fit to your usecases and needs. So you are welcome to have a closer look on the scripts.
 
-
-#### Make the Qlik Data Concierge accessible for your users.
-
-To make the Qlik Data Concierge accessible for your users you need to publish the reloaded application to a Stream in Qlik Sense that is accessible for your users.
-
-
-####**You are now good to go with the Qlik Data Concierge.**
+The Template qvf's are preloaded with data. It's possible to open them in the hub.
