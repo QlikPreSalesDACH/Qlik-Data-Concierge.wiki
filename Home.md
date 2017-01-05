@@ -15,7 +15,7 @@ In the right panel you can find an overview about the different installation ste
    * [3.2. QDC HANA Wizard](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/QDC-HANA-Wizard)
    * [3.3. QDC OnDemand Scenarios](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/QDC-OnDemand-Scenarios)
 
-* [**4. Add new Usecases**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Add-new-Usecases)
+* [**4. Add new Usecases**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Usecases)
 
 * [**Current limitations and known issues**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Current-limitations-and-known-issues)
 
