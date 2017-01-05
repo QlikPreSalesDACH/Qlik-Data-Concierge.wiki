@@ -1,4 +1,4 @@
- 1. Please navigate to your **Qlik Sense Hub** to open the imported Application (**Qlik Data Concierge V1.2**)
+ 1. Please navigate to your **Qlik Sense Hub** to open the imported Application (**Qlik Data Concierge V1.3**)
 
  2. Enter the "**Data Load Editor**" to edit the script.
  
