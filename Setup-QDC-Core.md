@@ -5,10 +5,10 @@ This guide describes step by step the installation with the **Qlik DataConcierge
  1. Execute the **Qlik DataConcierge v2.0.1.exe** file.
 
   ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/16.png?raw=true)
- -  Now you need to enter the path of your Qlik Sense Client folder. If you have a default installtion the folder should be under *C:\Program Files\Qlik\Sense\Client*.
+ 2.  Now you need to enter the path of your Qlik Sense Client folder. If you have a default installtion the folder should be under *C:\Program Files\Qlik\Sense\Client*.
   
   ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/17.png?raw=true)
- -  Please select the components you like to install.
+ 3.  Please select the components you like to install.
   
 	  - **Program Files**: contains main program files (is mandatory)
 	  - **Import Files**: Extensions, Apps and qvd files for shipped Demo cases
@@ -18,9 +18,21 @@ This guide describes step by step the installation with the **Qlik DataConcierge
 	  - **HANA OnDemand**: ODI Extension example on SAP HANA
 
  ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/18.png?raw=true) 
- - If you are fine with your selection you can **Install** the software. 
+ 4. If you are fine with your selection you can **Install** the software. 
  
  ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/19.png?raw=true)
- - When the installation is finished you can close the installation dialog. After finishing the installation the destination folder should open in Explorer.
+ 5. When the installation is finished you can close the installation dialog. After finishing the installation the destination folder should open in Explorer.
  
  ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/13.png?raw=true)
+
+ 6. Now we need to import the content to the QMC of Qlik Sense. Please import all
+	 - **Apps**
+	 - **Extensions**
+
+  In order to get a running demo environment we create a **QDC** folder under C:\ and import all files from **Import\QDC Folder** into it. If you like to store those file under a different path you can do so. Within the documenttaion we will name the folder in the upcoming sections **QDC** folder.
+
+ 7. After importing all files we need to adjust the config to your environment. To do so please open in the folder **json** and the file **qdc_config.json**. The content of the file should look like this:
+ 
+ ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/14.png?raw=true)
+
+ This JSON files contains the generell configuration to your Qlik Sense system (**general.connect**) and the configuration for each usecase. Please enter the connection to your system under **connect** and change the **appid's** for the scenarios to your imported appid's. ([Obtaining app IDs and object IDs](https://help.qlik.com/en-US/sense-developer/3.0/Subsystems/Mashups/Content/Howtos/mashups-obtain-app-object-id.htm))
