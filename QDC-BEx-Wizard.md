@@ -9,7 +9,7 @@
 
 Setup Data Connection to SAP BW System
 --------------------------------------
-To use the QDC BEx Wizard we to have a working BAPI and BEx connection to each connected SAP BW system. We recommend to use the current Qlik SAP Connector for SAP Netweaver (current version 6.3.2).
+To use the QDC BEx Wizard we need to have a working BAPI and BEx connection to each connected SAP BW system. We recommend to use the current Qlik SAP Connector for SAP Netweaver (current version 6.3.2).
 
 **BEx connection:**
  
