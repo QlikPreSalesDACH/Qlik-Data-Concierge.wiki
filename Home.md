@@ -8,12 +8,14 @@ In the right panel you can find an overview about the different installation ste
 
 * [**1. Requirements**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
 
+* [**2. Setup QDC Core**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
 
-* **2. Setup complete scenario**
-   * [2.1. Setup Mashup](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
-   * [2.2. Setup Custom Connectors](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Custom-Connectors)
-   * [2.3. Setup Metadata Extraction](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Metadata-Extraction)
+* [**3. Usecases**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
+   * [3.1. QDC BEx Wizard](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
+   * [3.2. QDC HANA Wizard](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
+   * [3.3. QDC OnDemand Scenarios](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-Mashup)
 
+* [**4. Add new Usecases**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Requirements)
 
 * [**Current limitations and known issues**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Current-limitations-and-known-issues)
 
