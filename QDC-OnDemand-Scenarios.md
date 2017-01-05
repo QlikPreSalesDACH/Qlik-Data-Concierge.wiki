@@ -13,8 +13,25 @@
     - QDC SAP HANA Live Template.qvf (SAP HANA example)
 
 
+How does it work?
+--------------------------------------
+As you see in the section above we are delivering 2 different OnDemand Demo Scenarios within the QDC setup. 
 
-Setup Data Connection to SAP HANA System
+ 1. **Actuals and Plan Scenario:**
+	 - working with data from a SAP BW BEx Query
+	 - let's the user pick a timeframe to aquire live data from SAP
+	 - delivers after the reload a Template application to start right away analysing your data
+ 2. **Live Flight Data Analysis Scenario:**
+	- working with data from SAP HANA tables
+	- delivers after the reload a Template application to start right away analysing your data
+	- the fact table is directly connected to the source and not cashed in memory (Direct Discovery)
+
+Both scenarios are using our internal ODI (OnDemand) extension to generate pre defined dashbaords containing live data during the runtime. The user is able to take his data "to go" and can directly analyse the data he needs to answer his questions. No need to request a dataset or a dashboard through IT. 
+
+If you like to get more information about the odi (OnDemand) extensions please qlik on the [link](http://help.qlik.com/en-US/sense-developer/3.1/pdf/User%20Guide%20%E2%80%93%20OnDemandApplicationGeneration%20Extension.pdf).
+
+----------
+Setup OnDemand Scenarios
 --------------------------------------
 
    
