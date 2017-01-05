@@ -34,6 +34,6 @@ Setup OnDemand Scenarios
 --------------------------------------
 The OnDemand Scenarios are working in the Qlik internal environment. It is not possible to gain access on the defined data from outside. 
 
-We are delivering these 2 scenarios to give you a kind of a blueprint to generate your onDemand Scenario that fit to your usecases and needs. So you are welcome to have a closer look on the scripts.
+We are delivering these 2 scenarios to give you a kind of a blueprint to generate your onDemand Scenario that fits to your usecases and needs. So you are welcome to have a closer look on the scripts.
 
 The Template qvf's are preloaded with data. It's possible to open them in the hub.
