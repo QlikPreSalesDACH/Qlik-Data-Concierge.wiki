@@ -27,6 +27,8 @@ Setup Metadata Extraction
 
    The Script contains just the section "**Data Model**". 
    
+   Replace the library connection with your connection to SAP HANA in line 1 and run the script.
+   
 ----------
 
 
