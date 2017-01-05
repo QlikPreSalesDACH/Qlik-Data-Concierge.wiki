@@ -10,7 +10,7 @@
 Setup Metadata Extraction
 -------------------------
 
- 1. Please navigate to your **Qlik Sense Hub** to open the imported Application (**Qlik Data Concierge V1.3**)
+ 1. Please navigate to your **Qlik Sense Hub** to open the imported Application (**QDC - Qlik Data Concierge V1.3**)
 
  2. Enter the "**Data Load Editor**" to edit the script.
  
@@ -43,7 +43,7 @@ Setup Metadata Extraction
 
  ![enter image description here](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Concierge/master/IMAGES/12.png)
 
- 2. Copy the files (**LOAD_App_Metadata.qvs**, **LOAD_BW_Metadata.qvs**) to your  **QVD Folder**.
+ 2. Copy the files (**LOAD_App_Metadata.qvs**, **LOAD_BW_Metadata.qvs**) to your  **QVD Folder**. If you have copied the QVD Folder within the QDC Core Setup the file should be already there.
 
  3.  Now define the set of SAP BW system(s) within the INLINE Table as described in the Data-Load Script
 
