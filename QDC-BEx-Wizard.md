@@ -7,6 +7,19 @@
     Backend (metadata):
     - QDC - Qlik Data Concierge V1.3.qvf
 
+Setup Data Connection to SAP BW System
+--------------------------------------
+To use the QDC BEx Wizard we to have a working BAPI and BEx connection to each connected SAP BW system. We recommend to use the current Qlik SAP Connector for SAP Netweaver (current version 6.3.2).
+
+**BEx connection:**
+ 
+
+ -  [create a BEx connection](http://help.qlik.com/en-US/connectors/Subsystems/SAP_SQL_Connector_help/Content/6.3/QS-connection/SAP-BEx-create-connection.htm) over the Qlik Script editor 
+
+**BAPI connection:**
+ 
+ - [create a BAPI connection](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/wiki/Setup-Custom-Connectors) as descriped in the following documentation to your SAP BW system.
+  
 Setup Metadata Extraction
 -------------------------
 
