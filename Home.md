@@ -20,12 +20,4 @@ In the right panel you can find an overview about the different installation ste
 * [**Current limitations and known issues**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Current-limitations-and-known-issues)
 
 ***
-
-* [**Setup a Quick Demo (Mashup only / no App-creation possible)**](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/Setup-a-Quick-Demo)
-
-
-
-
-
-***
 Please keep in mind this is an ongoing process to complete the documentation for QDC. We will keep this documentation Up2date as current as possible.
