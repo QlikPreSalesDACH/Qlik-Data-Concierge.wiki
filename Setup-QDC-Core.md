@@ -36,3 +36,22 @@ This guide describes step by step the installation with the **Qlik DataConcierge
  ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/14.png?raw=true)
 
  This JSON files contains the generell configuration to your Qlik Sense system (**general.connect**) and the configuration for each usecase. Please enter the connection to your system under **connect** and change the **appid's** for the scenarios to your imported appid's. ([Obtaining app IDs and object IDs](https://help.qlik.com/en-US/sense-developer/3.0/Subsystems/Mashups/Content/Howtos/mashups-obtain-app-object-id.htm))
+
+ 8. The second file in the **json** folder (**index_config.json**) contains your usecases which are available when you start the Data Concierge (index.html). 
+ 
+   ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/15.png?raw=true)
+
+ Each item will generate a container which contains a usecase. 
+ 
+ ![enter image description here](https://github.com/QlikPreSalesDACH/Qlik-Data-Concierge/blob/master/IMAGES/20.png?raw=true)
+
+ If you like to add or remove container you just need to add or delete the item in the json file.
+
+ 9. Now it should be possible to open the Qlik Data Concierge in your browser. Please test to run the site in your browser. the link to open the Qlik Data Concierge in your browser should look like this:
+ - **http(s)://<"hostname">/resources/DataConciergev2/index.html**
+ 
+  You can now go on and configure your usecases.
+
+   * [3.1. QDC BEx Wizard](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/QDC-BEx-Wizard)
+   * [3.2. QDC HANA Wizard](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/QDC-HANA-Wizard)
+   * [3.3. QDC OnDemand Scenarios](https://github.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/wiki/QDC-OnDemand-Scenarios)
