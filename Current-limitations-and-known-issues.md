@@ -4,13 +4,6 @@
 **Browser Versions**
 * please use the latest versions for your Browser of choice. We detected some issues with Firefox 44.1.
 
-**Metadata extraction - load time**
-* if you want to extract Metadata from "larger" BW system, please keep in mind that the extraction process might take several hours.
-* extraction process examples
-   * our internal B7Q system: 53 Querys, round about 5 minutes
-   * our interal B7T system: 1.760 Querys, round about 4 hours
-* of course you can always limit the number of Querys as described above
-
 **Member/Master data extraction**
 * the Metadata extraction process extract all Master data which is related to your selected Querys
 * within a customer environment you might see huge amounts of data in the area of Master data (e.g. customers, materials, etc.). In some cases there might be millions of rows that have to be extracted within a production scenario.
