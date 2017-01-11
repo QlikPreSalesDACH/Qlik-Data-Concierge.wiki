@@ -5,7 +5,7 @@ This document explains how to setup custom connectors within Qlik Sense with Sta
 
 ### Installation custom connectors
 
-Custom connectors have to be installed into the directory **C:\Program Files\Common Files\Qlik\Custom Data**. QlikView Connectors are installed within **C:\Program Files\Common Files\QlikTech\Custom Data**. If you want to install QlikView SAP Connectors (BAPI Connector and Bex Connector) for reuse within Qlik Sense, just copy the complete folders (QvBexConnector and QvSAPConnector) to **C:\Program Files\Common Files\Qlik\Custom Data**. 
+Custom connectors have to be installed into the directory **C:\Program Files\Common Files\Qlik\Custom Data**. QlikView Connectors are installed within **C:\Program Files\Common Files\QlikTech\Custom Data**. If you want to install QlikView SAP Connectors (BAPI Connector) for reuse within Qlik Sense, just copy the complete folders (QvSAPConnector) to **C:\Program Files\Common Files\Qlik\Custom Data**. 
 
 **Restart Qlik Sense Engine Services after the installation!**
 
@@ -16,28 +16,27 @@ Custom connectors are not available within standard data connection dialogues of
 
 ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/6.JPG)
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/7.JPG)
+![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/23.png)
 
 ### Customize new data connection
 Generate a connection string for the custom connector within a QlikView Desktop Client. For SAP Bex Connector a connection string looks like this:
 
 `CUSTOM CONNECT TO
-"Provider=QvBexConnector.exe;servertype=0;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
+"Provider=QvSAPBAPIConnector.dll;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
 ;SNC_MODE=false;SNC_QOP=9;XUserId=xxx;XPassword=xxx;";`
 
 
 Go to QMC-> Data Connections and search for the data connections created by the steps mentioned above.
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/8.JPG)
+![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/24.png)
 
 Replace the connection string by your QlikView connection string. Delete the sections UserID and Password from the connection string. Afterwards the connection string should look like this:
 
 `CUSTOM CONNECT TO
-"Provider=QvBexConnector.exe;servertype=0;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
-;SNC_MODE=false;SNC_QOP=9;";`
+"Provider=QvSAPBAPIConnector.dll;ASHOST=xxx;CLIENT=100;SYSNR=12;";`
 
 Use the User ID and Password fields of the Data Connection Edit Screen to provide your credentials.
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/9.JPG)
+![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/25.png)
 
 Now your new data connection is ready to use within data load editor.
