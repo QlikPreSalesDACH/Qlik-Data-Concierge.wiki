@@ -16,10 +16,10 @@ Custom connectors are not available within standard data connection dialogues of
 
 ![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/6.JPG)
 
-![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Qoncierge/master/IMAGES/23.png)
+![](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Data-Concierge/master/IMAGES/23.png)
 
 ### Customize new data connection
-Generate a connection string for the custom connector within a QlikView Desktop Client. For SAP BAPI Connector a connection string looks like this:
+Generate a connection string for the custom connector within a QlikView Desktop Client. For SAP Bex Connector a connection string looks like this:
 
 `CUSTOM CONNECT TO
 "Provider=QvSAPBAPIConnector.dll;ASHOST=xxx;CLIENT=100;SYSNR=12;Timeout=3600
